@@ -1,3 +1,0 @@
-alert(
-    'SAFS Exportador carregado!'
-);
